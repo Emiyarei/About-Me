@@ -108,8 +108,8 @@ Exploring serverless application development and cloud-based backend architectur
 ### 💻 Personal Portfolio
 A personal portfolio showcasing my technical background, projects and professional development journey.
 
-**Repository:** [personal-portfolio]([https://github.com/Emiyarei/personal-portfolio](https://github.com/Emiyarei/kelvin-jones-portfolio))
-
+**Repository:**[ [personal-portfolio]([https://github.com/Emiyarei/personal-portfolio](https://github.com/Emiyarei/kelvin-jones-portfolio))
+](https://github.com/Emiyarei/kelvin-jones-portfolio)
 ### 🌐 Apex Mobile Detailing
 A website project developed for a mobile detailing business.
 
